@@ -1,1 +1,3 @@
-# This is the Home_page of my sciccors-shorten-url
+# Sample Homepage
+
+General information about scissor-shorten-url project.
